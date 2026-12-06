@@ -128,7 +128,7 @@ def draw_hero(draw):
     # flagpole with the flag at half-mast, left of centre
     px = 300
     draw.line([(px, 196), (px, y1)], fill=DARK, width=4)
-    fx0, fy0, fx1, fy1 = px + 4, 232, px + 52, 262
+    fx0, fy0, fx1, fy1 = px + 4, 268, px + 52, 298
     draw.rectangle([fx0, fy0, fx1, fy1], fill=(255, 255, 255))
     for i in range(3):
         sy = fy0 + 4 + i * 10
@@ -217,8 +217,8 @@ def main():
 
     # ticker
     d.rectangle([0, 936, W, 985], fill=NAVY)
-    ticker = ("TSMC ARIZONA FAB \u00b7 GAZA STORM: 220,000 \u00b7 GAMBIA VOTES "
-              "\u00b7 MANGIONE 25 YEARS \u00b7 600,000 RUSSIAN DEAD")
+    ticker = ("TSMC FAB \u00b7 GAZA STORM: 220K \u00b7 GAMBIA VOTES "
+              "\u00b7 MANGIONE 25YRS \u00b7 600K RUSSIAN DEAD \u00b7 CHANNEL: 3 DEAD")
     ts2 = fit_size(ticker, SANS_B, W - 2 * MARGIN, 20, floor=14)
     f_t = font(SANS_B, ts2)
     d.text(((W - f_t.getlength(ticker)) / 2, 951), ticker, font=f_t, fill=(255, 255, 255))
